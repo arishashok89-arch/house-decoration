@@ -1,0 +1,1267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olive & Ruby | House Decoration</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --red: #a52d35;
+    --dark-red: #76232b;
+    --olive: #59643a;
+    --light-olive: #87915d;
+    --cream: #f7f4e9;
+    --dark: #282b20;
+    --white: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+.section-padding {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: var(--red);
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 45px);
+    color: var(--olive);
+    margin-top: 12px;
+}
+
+.section-heading p {
+    max-width: 650px;
+    margin: 12px auto 0;
+    color: #777;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: var(--olive);
+    padding: 14px 0;
+    border-bottom: 5px solid var(--red);
+    border-radius: 0 0 38px 38px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 20px #0002;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.navbar-brand span {
+    color: #f4c6a7;
+}
+
+.navbar-nav {
+    gap: 8px;
+}
+
+.nav-link {
+    color: white !important;
+    padding: 10px 17px !important;
+    border-radius: 30px 5px 30px 5px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: var(--red);
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+.navbar-toggler {
+    border: 1px solid white;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* PAGE NAVIGATION */
+
+.page {
+    display: none;
+    animation: pageFade .5s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes pageFade {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* HERO SLIDER */
+
+.hero .carousel-item {
+    height: 590px;
+    min-height: 420px;
+    position: relative;
+}
+
+.hero .carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    filter: brightness(.52);
+}
+
+.hero-caption {
+    position: absolute;
+    left: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 650px;
+    color: white;
+    z-index: 2;
+}
+
+.hero-caption small {
+    color: #f5c5a9;
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+.hero-caption h1 {
+    font-size: clamp(42px, 6vw, 75px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero-caption p {
+    font-size: 17px;
+    max-width: 530px;
+    line-height: 1.8;
+}
+
+.main-btn {
+    display: inline-block;
+    background: var(--red);
+    color: white;
+    text-decoration: none;
+    padding: 14px 27px;
+    border-radius: 30px 5px 30px 5px;
+    font-weight: 700;
+    border: 2px solid var(--red);
+    transition: .3s;
+    cursor: pointer;
+}
+
+.main-btn:hover {
+    background: var(--olive);
+    border-color: var(--olive);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.outline-btn {
+    display: inline-block;
+    color: white;
+    border: 2px solid white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px 30px 5px 30px;
+    margin-left: 10px;
+}
+
+/* IMAGE SHAPES */
+
+.img-circle {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.img-oval {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 50% / 35%;
+}
+
+.img-arch {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 180px 180px 12px 12px;
+}
+
+.img-hex {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+.img-rounded {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 20px 80px 20px 80px;
+}
+
+/* ABOUT INTRO */
+
+.intro-box {
+    background: white;
+    padding: 35px;
+    border-radius: 12px 70px 12px 70px;
+    box-shadow: 0 10px 30px #0000000b;
+}
+
+.intro-box h2 {
+    color: var(--olive);
+    font-size: 38px;
+}
+
+.intro-box p {
+    line-height: 1.9;
+    color: #777;
+}
+
+.check-list {
+    list-style: none;
+    padding: 0;
+}
+
+.check-list li {
+    margin: 13px 0;
+    color: var(--olive);
+    font-weight: 600;
+}
+
+.check-list li::before {
+    content: "✦ ";
+    color: var(--red);
+    margin-right: 8px;
+}
+
+/* SERVICE CARDS */
+
+.service-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px 55px 15px 55px;
+    height: 100%;
+    box-shadow: 0 8px 25px #0000000c;
+    transition: .4s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px #59643a25;
+}
+
+.service-card img {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px 55px 12px 12px;
+}
+
+.service-card h4 {
+    color: var(--red);
+    margin-top: 20px;
+}
+
+.service-card p {
+    color: #777;
+    line-height: 1.7;
+}
+
+/* PROJECT CARDS */
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 65px 10px 65px 10px;
+    height: 340px;
+}
+
+.project-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.project-card:hover img {
+    transform: scale(1.1);
+}
+
+.project-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    color: white;
+    padding: 35px 20px 20px;
+    background: linear-gradient(transparent, #171a12e8);
+}
+
+.project-info h4 {
+    font-size: 24px;
+}
+
+/* STATS */
+
+.stats {
+    background: var(--olive);
+    color: white;
+    padding: 50px 0;
+    border-radius: 70px 0 70px 0;
+}
+
+.stat-box h2 {
+    color: #f3c2a4;
+    font-size: 45px;
+}
+
+.stat-box p {
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+/* TABLE */
+
+.table-area {
+    background: white;
+    padding: 25px;
+    border-radius: 15px 50px 15px 50px;
+    box-shadow: 0 10px 30px #0000000b;
+}
+
+.table thead th {
+    background: var(--olive);
+    color: white;
+    padding: 17px;
+}
+
+.table tbody td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background: #f7f2e8;
+}
+
+/* GALLERY */
+
+.gallery-img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    transition: .4s;
+    border: 5px solid white;
+    box-shadow: 0 5px 20px #0001;
+}
+
+.gallery-img:hover {
+    transform: scale(1.04) rotate(1deg);
+}
+
+.gallery-round {
+    border-radius: 50%;
+}
+
+.gallery-oval {
+    border-radius: 50% / 30%;
+}
+
+.gallery-arch {
+    border-radius: 150px 150px 15px 15px;
+}
+
+.gallery-tilt {
+    border-radius: 10px 70px 10px 70px;
+}
+
+/* TESTIMONIAL */
+
+.testimonial {
+    background: white;
+    padding: 30px;
+    height: 100%;
+    border-left: 5px solid var(--red);
+    border-radius: 5px 40px 5px 40px;
+}
+
+.testimonial p {
+    color: #777;
+    line-height: 1.8;
+}
+
+.stars {
+    color: #d69a34;
+    letter-spacing: 4px;
+}
+
+/* CONTACT */
+
+.contact-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px 55px 12px 55px;
+    height: 100%;
+}
+
+.contact-card h3 {
+    color: var(--olive);
+}
+
+.form-control, .form-select {
+    padding: 13px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--olive);
+    box-shadow: 0 0 0 .2rem #59643a22;
+}
+
+.map-frame {
+    width: 100%;
+    height: 380px;
+    border: 0;
+    border-radius: 20px 70px 20px 70px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #252a1c;
+    color: #ddd;
+    padding: 55px 0 20px;
+    border-top: 7px solid var(--red);
+}
+
+footer h3, footer h5 {
+    color: #e6b59a;
+}
+
+footer p {
+    color: #c6c6bc;
+    line-height: 1.8;
+}
+
+footer a {
+    display: block;
+    text-decoration: none;
+    color: #ddd;
+    margin: 10px 0;
+}
+
+footer a:hover {
+    color: #e6b59a;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff30;
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 30px;
+}
+
+/* MOBILE */
+
+@media(max-width: 991px) {
+    .navbar {
+        border-radius: 0 0 25px 25px;
+    }
+
+    .navbar-nav {
+        padding-top: 15px;
+    }
+
+    .nav-link {
+        display: inline-block;
+        margin: 4px 0;
+    }
+
+    .hero .carousel-item {
+        height: 520px;
+    }
+
+    .hero-caption {
+        left: 7%;
+        right: 7%;
+    }
+}
+
+@media(max-width: 576px) {
+    .section-padding {
+        padding: 55px 0;
+    }
+
+    .hero .carousel-item {
+        height: 500px;
+    }
+
+    .hero-caption h1 {
+        font-size: 42px;
+    }
+
+    .hero-caption p {
+        font-size: 14px;
+    }
+
+    .outline-btn {
+        margin: 12px 0 0;
+    }
+
+    .intro-box {
+        padding: 25px;
+    }
+
+    .img-arch, .img-oval {
+        height: 280px;
+    }
+
+    .map-frame {
+        height: 300px;
+    }
+
+    footer {
+        text-align: center;
+    }
+
+    footer .row > div {
+        margin-bottom: 25px;
+    }
+
+    .footer-bottom {
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+<div class="container">
+    <a class="navbar-brand" href="#home" onclick="showPage('home')">
+        Olive <span>&</span> Ruby
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#home" onclick="showPage('home')">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services" onclick="showPage('services')">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects" onclick="showPage('projects')">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery" onclick="showPage('gallery')">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#resources" onclick="showPage('resources')">Packages</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about" onclick="showPage('about')">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact" onclick="showPage('contact')">Contact</a></li>
+        </ul>
+    </div>
+</div>
+</nav>
+
+<!-- ================= HOME PAGE ================= -->
+<div id="home" class="page active">
+
+<section class="hero">
+<div id="homeSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#homeSlider" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#homeSlider" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#homeSlider" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85" alt="Elegant modern living room">
+            <div class="hero-caption">
+                <small>WELCOME TO OLIVE & RUBY</small>
+                <h1>Make Your House Feel Like Home</h1>
+                <p>Beautiful interiors, thoughtful details and timeless decoration designed around your lifestyle.</p>
+                <a href="#services" onclick="showPage('services')" class="main-btn">Explore Services</a>
+                <a href="#contact" onclick="showPage('contact')" class="outline-btn">Get In Touch</a>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1800&q=85" alt="Stylish interior decoration">
+            <div class="hero-caption">
+                <small>DESIGN WITH PERSONALITY</small>
+                <h1>Every Corner Tells A Story</h1>
+                <p>We bring colour, comfort and creativity together to create spaces that feel truly yours.</p>
+                <a href="#projects" onclick="showPage('projects')" class="main-btn">View Projects</a>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85" alt="Beautiful luxury home interior">
+            <div class="hero-caption">
+                <small>YOUR DREAM, OUR DESIGN</small>
+                <h1>Live Beautifully Every Day</h1>
+                <p>From cosy bedrooms to stunning living spaces, discover decoration that makes a difference.</p>
+                <a href="#contact" onclick="showPage('contact')" class="main-btn">Plan Your Home</a>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#homeSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#homeSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+</section>
+
+<!-- INTRO -->
+<section class="section-padding">
+<div class="container">
+    <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+            <img class="img-arch" src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=900&q=85" alt="Beautifully decorated living room">
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+            <div class="intro-box">
+                <span style="color:var(--red);letter-spacing:3px;font-weight:bold;">ABOUT OUR STYLE</span>
+                <h2>Decorating Spaces With Love & Creativity</h2>
+                <p>Olive & Ruby is a house decoration studio focused on creating attractive, comfortable and practical spaces. We combine modern design with warm colours and beautiful details.</p>
+                <ul class="check-list">
+                    <li>Personalised interior decoration</li>
+                    <li>Creative colour combinations</li>
+                    <li>Furniture and lighting selection</li>
+                    <li>Beautiful spaces within your budget</li>
+                </ul>
+                <button class="main-btn" onclick="showPage('about')">Discover Our Story</button>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- SERVICES PREVIEW -->
+<section class="section-padding" style="background:#eeebdf;">
+<div class="container">
+    <div class="section-heading" data-aos="fade-up">
+        <span>What We Do</span>
+        <h2>Our Decoration Services</h2>
+        <p>We help transform ordinary rooms into wonderful living spaces.</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up">
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=85" alt="Living room decoration">
+                <h4>Living Room Design</h4>
+                <p>Elegant furniture, attractive wall colours and comfortable layouts.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=85" alt="Bedroom decoration">
+                <h4>Bedroom Decoration</h4>
+                <p>Peaceful bedrooms with beautiful lighting, fabrics and furniture.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=85" alt="Kitchen interior">
+                <h4>Kitchen Styling</h4>
+                <p>Smart storage, modern cabinets and stylish kitchen decoration.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-5">
+        <button class="main-btn" onclick="showPage('services')">View All Services</button>
+    </div>
+</div>
+</section>
+
+<!-- STATS -->
+<section class="section-padding">
+<div class="container">
+    <div class="stats">
+        <div class="row text-center g-4">
+            <div class="col-6 col-md-3 stat-box">
+                <h2>120+</h2><p>Design Ideas</p>
+            </div>
+            <div class="col-6 col-md-3 stat-box">
+                <h2>85+</h2><p>Happy Clients</p>
+            </div>
+            <div class="col-6 col-md-3 stat-box">
+                <h2>60+</h2><p>Home Projects</p>
+            </div>
+            <div class="col-6 col-md-3 stat-box">
+                <h2>8+</h2><p>Years of Ideas</p>
+            </div>
+        </div>
+    </div>
+    <p class="text-center small text-muted mt-3">Illustrative website figures — replace with your actual business statistics.</p>
+</div>
+</section>
+
+<!-- PROJECT PREVIEW -->
+<section class="section-padding" style="background:#eeebdf;">
+<div class="container">
+    <div class="section-heading">
+        <span>Our Work</span>
+        <h2>Featured Home Makeovers</h2>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4" data-aos="zoom-in">
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=900&q=85" alt="Luxury living space">
+                <div class="project-info"><h4>Modern Living</h4><p>Warm and elegant interiors</p></div>
+            </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85" alt="Modern home design">
+                <div class="project-info"><h4>Natural Harmony</h4><p>Earthy colours and textures</p></div>
+            </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Contemporary interior">
+                <div class="project-info"><h4>Contemporary Home</h4><p>Simple and sophisticated</p></div>
+            </div>
+        </div>
+    </div>
+    <div class="text-center mt-5">
+        <button class="main-btn" onclick="showPage('projects')">See More Projects</button>
+    </div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section-padding">
+<div class="container">
+    <div class="section-heading">
+        <span>Client Stories</span>
+        <h2>What People Say</h2>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"The living room looks completely different. The colours and furniture choices are wonderful."</p>
+                <h5>Priya R.</h5>
+                <small>Home Decoration Client</small>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"A beautiful bedroom design with thoughtful details. The whole experience was lovely."</p>
+                <h5>Arun K.</h5>
+                <small>Interior Styling Client</small>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"Creative ideas and a very welcoming design approach. We love our new home."</p>
+                <h5>Meena S.</h5>
+                <small>Home Styling Client</small>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+</div>
+
+<!-- ================= SERVICES PAGE ================= -->
+<div id="services" class="page">
+<section class="section-padding">
+<div class="container">
+    <div class="section-heading">
+        <span>Our Expertise</span>
+        <h2>Decoration Services</h2>
+        <p>Beautiful design solutions for every room in your home.</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4"><div class="service-card">
+            <img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=800&q=85" alt="Living room">
+            <h4>Living Room Styling</h4><p>Furniture placement, wall decoration, curtains and lighting.</p>
+        </div></div>
+        <div class="col-md-4"><div class="service-card">
+            <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=800&q=85" alt="Bedroom">
+            <h4>Bedroom Interiors</h4><p>Comfortable beds, soft furnishings and calming colour schemes.</p>
+        </div></div>
+        <div class="col-md-4"><div class="service-card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=85" alt="Home exterior">
+            <h4>Exterior Decoration</h4><p>Outdoor seating, entryways, balconies and garden styling.</p>
+        </div></div>
+        <div class="col-md-4"><div class="service-card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Modern dining room">
+            <h4>Dining Room Design</h4><p>Beautiful dining furniture, table arrangements and lighting.</p>
+        </div></div>
+        <div class="col-md-4"><div class="service-card">
+            <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=800&q=85" alt="Kitchen decoration">
+            <h4>Kitchen Decoration</h4><p>Modern kitchen styling, storage ideas and colour coordination.</p>
+        </div></div>
+        <div class="col-md-4"><div class="service-card">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=85" alt="Home accessories">
+            <h4>Accessories & Decor</h4><p>Mirrors, plants, artwork, rugs, lamps and decorative objects.</p>
+        </div></div>
+    </div>
+</div>
+</section>
+
+<section class="section-padding" style="background:#eeebdf;">
+<div class="container">
+    <div class="section-heading">
+        <span>Our Process</span>
+        <h2>How We Work</h2>
+    </div>
+    <div class="row g-4 text-center">
+        <div class="col-md-3"><div class="intro-box"><h2>01</h2><h5>Consultation</h5><p>Understand your ideas and requirements.</p></div></div>
+        <div class="col-md-3"><div class="intro-box"><h2>02</h2><h5>Planning</h5><p>Prepare a design and decoration plan.</p></div></div>
+        <div class="col-md-3"><div class="intro-box"><h2>03</h2><h5>Selection</h5><p>Choose colours, materials and furniture.</p></div></div>
+        <div class="col-md-3"><div class="intro-box"><h2>04</h2><h5>Transformation</h5><p>Bring the finished design together.</p></div></div>
+    </div>
+</div>
+</section>
+</div>
+
+<!-- ================= PROJECTS PAGE ================= -->
+<div id="projects" class="page">
+<section class="section-padding">
+<div class="container">
+    <div class="section-heading">
+        <span>Our Portfolio</span>
+        <h2>Beautiful Home Projects</h2>
+        <p>Explore different styles and decoration concepts.</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6"><div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Luxury interior project">
+            <div class="project-info"><h4>Olive Modern Residence</h4><p>Modern living room concept</p></div>
+        </div></div>
+        <div class="col-md-6"><div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Elegant living room project">
+            <div class="project-info"><h4>Ruby Comfort Home</h4><p>Warm and welcoming interior</p></div>
+        </div></div>
+        <div class="col-md-6"><div class="project-card">
+            <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=1000&q=85" alt="Bedroom makeover">
+            <div class="project-info"><h4>Dream Bedroom</h4><p>Calm and comfortable bedroom</p></div>
+        </div></div>
+        <div class="col-md-6"><div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=85" alt="Contemporary house interior">
+            <div class="project-info"><h4>Nature Inspired Home</h4><p>Natural materials and textures</p></div>
+        </div></div>
+        <div class="col-md-6"><div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1000&q=85" alt="Modern lounge">
+            <div class="project-info"><h4>Elegant Lounge</h4><p>Contemporary furniture selection</p></div>
+        </div></div>
+        <div class="col-md-6"><div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85" alt="Kitchen project">
+            <div class="project-info"><h4>Modern Kitchen</h4><p>Clean and practical styling</p></div>
+        </div></div>
+    </div>
+</div>
+</section>
+</div>
+
+<!-- ================= GALLERY PAGE ================= -->
+<div id="gallery" class="page">
+<section class="section-padding">
+<div class="container">
+    <div class="section-heading">
+        <span>Visual Inspiration</span>
+        <h2>Decoration Gallery</h2>
+        <p>Different rooms, textures, shapes and decoration ideas.</p>
+    </div>
+
+    <div class="row g-4 align-items-center">
+        <div class="col-6 col-md-4"><img class="gallery-img gallery-round" src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=700&q=85" alt="Living room inspiration"></div>
+        <div class="col-6 col-md-4"><img class="gallery-img gallery-arch" src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=85" alt="Decorative room"></div>
+        <div class="col-6 col-md-4"><img class="gallery-img gallery-oval" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=85" alt="Modern home style"></div>
+        <div class="col-6 col-md-4"><img class="gallery-img gallery-tilt" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=85" alt="Home furniture"></div>
+        <div class="col-6 col-md-4"><img class="gallery-img gallery-arch" src="https://images.unsplash.com/photo-1615874694520-474822394e73?auto=format&fit=crop&w=700&q=85" alt="Bedroom decoration"></div>
+        <div class="col-6 col-md-4"><img class="gallery-img gallery-round" src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=700&q=85" alt="Kitchen style"></div>
+        <div class="col-6 col-md-4"><img class="gallery-img gallery-oval" src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=700&q=85" alt="Bedroom inspiration"></div>
+        <div class="col-6 col-md-4"><img class="gallery-img gallery-tilt" src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=85" alt="Interior detail"></div>
+        <div class="col-6 col-md-4"><img class="gallery-img gallery-arch" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=700&q=85" alt="Modern house interior"></div>
+    </div>
+</div>
+</section>
+</div>
+
+<!-- ================= PACKAGES PAGE ================= -->
+<div id="resources" class="page">
+<section class="section-padding">
+<div class="container">
+    <div class="section-heading">
+        <span>Our Plans</span>
+        <h2>Decoration Packages</h2>
+        <p>Example packages to help you plan your home decoration budget.</p>
+    </div>
+
+    <div class="table-area table-responsive">
+        <table class="table table-bordered text-center align-middle">
+            <thead>
+                <tr>
+                    <th>Package</th>
+                    <th>Services Included</th>
+                    <th>Suitable For</th>
+                    <th>Starting Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Essential</strong></td>
+                    <td>Colour advice, accessories and layout ideas</td>
+                    <td>Single room</td>
+                    <td>₹15,000</td>
+                </tr>
+                <tr>
+                    <td><strong>Premium</strong></td>
+                    <td>Furniture styling, lighting and wall decoration</td>
+                    <td>2–3 rooms</td>
+                    <td>₹35,000</td>
+                </tr>
+                <tr>
+                    <td><strong>Luxury</strong></td>
+                    <td>Complete design planning and decoration support</td>
+                    <td>Full home</td>
+                    <td>₹75,000</td>
+                </tr>
+                <tr>
+                    <td><strong>Custom</strong></td>
+                    <td>Personalised service based on your requirements</td>
+                    <td>Any space</td>
+                    <td>On Request</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <p class="text-muted small mt-3">Prices are sample website content, not confirmed business quotations. Actual costs depend on materials, location and project size.</p>
+</div>
+</section>
+
+<section class="section-padding" style="background:#eeebdf;">
+<div class="container">
+    <div class="section-heading">
+        <span>Materials & Finishes</span>
+        <h2>Popular Decoration Choices</h2>
+    </div>
+    <div class="table-area table-responsive">
+        <table class="table table-striped table-bordered text-center">
+            <thead>
+                <tr><th>Material</th><th>Common Use</th><th>Style</th><th>Maintenance</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Natural Wood</td><td>Furniture and flooring</td><td>Warm and classic</td><td>Medium</td></tr>
+                <tr><td>Marble</td><td>Countertops and flooring</td><td>Elegant</td><td>Medium</td></tr>
+                <tr><td>Glass</td><td>Partitions and tables</td><td>Modern</td><td>Regular cleaning</td></tr>
+                <tr><td>Cotton Fabric</td><td>Curtains and cushions</td><td>Soft and cosy</td><td>Easy</td></tr>
+                <tr><td>Indoor Plants</td><td>Room decoration</td><td>Natural</td><td>Regular care</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+</section>
+</div>
+
+<!-- ================= ABOUT PAGE ================= -->
+<div id="about" class="page">
+<section class="section-padding">
+<div class="container">
+    <div class="section-heading">
+        <span>Who We Are</span>
+        <h2>Our Story & Design Philosophy</h2>
+    </div>
+
+    <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+            <img class="img-oval" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Beautiful interior design">
+        </div>
+        <div class="col-lg-6">
+            <div class="intro-box">
+                <h2>Designing Homes That Feel Special</h2>
+                <p>At Olive & Ruby, we believe a beautiful home is more than furniture and decoration. It is a place where comfort, personality and creativity come together.</p>
+                <p>Our approach combines earthy olive-green tones, warm red accents, natural textures and practical design ideas to create welcoming spaces.</p>
+                <ul class="check-list">
+                    <li>Creative and thoughtful design</li>
+                    <li>Comfortable and practical spaces</li>
+                    <li>Attention to small details</li>
+                    <li>Ideas for different budgets</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<section class="section-padding" style="background:#eeebdf;">
+<div class="container">
+    <div class="section-heading">
+        <span>Our Values</span>
+        <h2>What Makes Our Style Different?</h2>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-4"><div class="intro-box text-center"><h2>✦</h2><h4>Creativity</h4><p>Fresh ideas and thoughtful combinations for every room.</p></div></div>
+        <div class="col-md-4"><div class="intro-box text-center"><h2>❋</h2><h4>Comfort</h4><p>Designs that look beautiful and work for everyday living.</p></div></div>
+        <div class="col-md-4"><div class="intro-box text-center"><h2>♡</h2><h4>Personal Touch</h4><p>Spaces that reflect your own taste and personality.</p></div></div>
+    </div>
+</div>
+</section>
+</div>
+
+<!-- ================= CONTACT PAGE ================= -->
+<div id="contact" class="page">
+<section class="section-padding">
+<div class="container">
+    <div class="section-heading">
+        <span>Let's Talk</span>
+        <h2>Contact Our Design Team</h2>
+        <p>Tell us about your dream home and decoration ideas.</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-5">
+            <div class="contact-card">
+                <h3>Get In Touch</h3>
+                <p class="text-muted mt-3">We would love to hear about your next home decoration project.</p>
+                <hr>
+                <h5 style="color:var(--red);">Our Studio</h5>
+                <p>Olive & Ruby House Decoration<br>India</p>
+                <h5 style="color:var(--red);">Email</h5>
+                <p>hello@oliveandruby.example</p>
+                <h5 style="color:var(--red);">Working Hours</h5>
+                <p>Monday – Saturday<br>9:00 AM – 6:00 PM</p>
+                <p class="small text-muted">Replace the sample contact details with your actual business information.</p>
+            </div>
+        </div>
+
+        <div class="col-lg-7">
+            <div class="contact-card">
+                <h3>Send Your Enquiry</h3>
+                <form id="contactForm">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                    </div>
+                    <input type="text" class="form-control" placeholder="Subject">
+                    <select class="form-select" required>
+                        <option value="">Select a Service</option>
+                        <option>Living Room Decoration</option>
+                        <option>Bedroom Decoration</option>
+                        <option>Kitchen Decoration</option>
+                        <option>Full Home Decoration</option>
+                        <option>Other</option>
+                    </select>
+                    <textarea class="form-control" rows="5" placeholder="Tell us about your project..." required></textarea>
+                    <button type="submit" class="main-btn">Submit Enquiry</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- MAP -->
+<section class="section-padding" style="background:#eeebdf;">
+<div class="container">
+    <div class="section-heading">
+        <span>Find Us</span>
+        <h2>Our Location</h2>
+        <p>Map preview — change the location to your actual studio address.</p>
+    </div>
+    <iframe
+        class="map-frame"
+        src="https://www.google.com/maps?q=India&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Map showing India">
+    </iframe>
+</div>
+</section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+    <div class="row g-4">
+        <div class="col-lg-4">
+            <h3>Olive <span style="color:#f0b99d;">& Ruby</span></h3>
+            <p>Making every corner beautiful. Discover creative house decoration ideas, timeless styles and comfortable interiors.</p>
+        </div>
+
+        <div class="col-lg-2 col-6">
+            <h5>Quick Links</h5>
+            <a href="#home" onclick="showPage('home')">Home</a>
+            <a href="#services" onclick="showPage('services')">Services</a>
+            <a href="#projects" onclick="showPage('projects')">Projects</a>
+            <a href="#gallery" onclick="showPage('gallery')">Gallery</a>
+        </div>
+
+        <div class="col-lg-3 col-6">
+            <h5>Explore</h5>
+            <a href="#resources" onclick="showPage('resources')">Packages</a>
+            <a href="#about" onclick="showPage('about')">About Us</a>
+            <a href="#contact" onclick="showPage('contact')">Contact</a>
+        </div>
+
+        <div class="col-lg-3">
+            <h5>Our Style</h5>
+            <p>Olive Green · Ruby Red<br>Modern · Classic · Natural</p>
+            <p>Beautiful homes begin with thoughtful details.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p class="mb-0">© 2026 Olive & Ruby House Decoration. All Rights Reserved.</p>
+    </div>
+</div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+    duration: 900,
+    once: true,
+    offset: 80
+});
+
+// SEPARATE PAGE NAVIGATION
+function showPage(pageId, updateHistory = true) {
+    const pages = document.querySelectorAll('.page');
+    const links = document.querySelectorAll('.nav-link');
+
+    const selectedPage = document.getElementById(pageId);
+    if (!selectedPage) pageId = 'home';
+
+    pages.forEach(page => {
+        page.classList.remove('active');
+    });
+
+    document.getElementById(pageId).classList.add('active');
+
+    links.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + pageId) {
+            link.classList.add('active');
+        }
+    });
+
+    if (updateHistory) {
+        history.pushState({page: pageId}, '', '#' + pageId);
+    }
+
+    // Close mobile navigation after clicking
+    const nav = document.getElementById('mainNav');
+    const bsCollapse = bootstrap.Collapse.getInstance(nav);
+    if (bsCollapse) {
+        bsCollapse.hide();
+    }
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+
+    setTimeout(() => {
+        AOS.refresh();
+    }, 100);
+}
+
+// Browser back and forward navigation
+window.addEventListener('popstate', function() {
+    const pageId = location.hash.replace('#', '') || 'home';
+    showPage(pageId, false);
+});
+
+// Open correct page when loading a URL
+window.addEventListener('DOMContentLoaded', function() {
+    const pageId = location.hash.replace('#', '') || 'home';
+    showPage(pageId, false);
+});
+
+// Demo contact form
+document.getElementById('contactForm').addEventListener('submit', function(event) {
+    event.preventDefault();
+    alert('Thank you! Your enquiry has been received in this demo website.');
+    this.reset();
+});
+</script>
+
+</body>
+</html>
